@@ -52,6 +52,7 @@ implements Queueable, Database.AllowsCallouts {
         } catch (Exception e) {
 
             System.debug('Callout Error: ' + e.getMessage());
+            System.debug('Callout Error: ' + e.getMessage());
         }
     }
 
